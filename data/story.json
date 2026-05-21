@@ -1,0 +1,83 @@
+{
+  "game_title": "Funny Horror Game",
+  "game_version": "0.1.0",
+  "author": "Your Name",
+  "description": "A first-person funny horror game with customizable storylines.",
+  "levels": [
+    {
+      "name": "Intro Level",
+      "description": "Welcome to the spooky mansion. But wait, the ghosts are hilarious!",
+      "environment": "mansion",
+      "music": "intro_theme.ogg",
+      "enemies": [
+        {
+          "name": "Silly Ghost 1",
+          "type": "ghost",
+          "position": [5, 1, 0],
+          "health": 20,
+          "damage": 5,
+          "speed": 3,
+          "patrol_points": [
+            [5, 1, 0],
+            [5, 1, 10],
+            [15, 1, 10],
+            [15, 1, 0]
+          ]
+        },
+        {
+          "name": "Clumsy Skeleton",
+          "type": "skeleton",
+          "position": [20, 1, 5],
+          "health": 30,
+          "damage": 8,
+          "speed": 2,
+          "patrol_points": [
+            [20, 1, 5],
+            [25, 1, 5]
+          ]
+        }
+      ],
+      "objectives": [
+        "Survive the hilarious ghost encounters",
+        "Reach the exit door"
+      ]
+    },
+    {
+      "name": "The Kitchen Chaos",
+      "description": "The kitchen is full of comedic creatures. Be careful not to laugh too hard!",
+      "environment": "kitchen",
+      "music": "kitchen_chaos.ogg",
+      "enemies": [
+        {
+          "name": "Dancing Zombie",
+          "type": "zombie",
+          "position": [0, 1, 0],
+          "health": 25,
+          "damage": 6,
+          "speed": 2.5,
+          "patrol_points": [
+            [0, 1, 0],
+            [10, 1, 0],
+            [10, 1, 10],
+            [0, 1, 10]
+          ]
+        }
+      ],
+      "objectives": [
+        "Don't burn down the kitchen",
+        "Escape the dancing zombie"
+      ]
+    }
+  ],
+  "dialogues": {
+    "intro": "Welcome to the funniest horror game ever made!",
+    "ghost_laugh": "*laughs spookily but also adorably*",
+    "level_complete": "You survived! Congratulations!",
+    "game_over": "You were defeated by cuteness!"
+  },
+  "assets": {
+    "models_path": "user://models/",
+    "audio_path": "user://audio/",
+    "textures_path": "user://textures/"
+  }
+}

@@ -1,0 +1,30 @@
+# Godot-specific ignores
+.godot/
+*.translation
+*.ods
+
+# Mono-specific ignores
+mono_crash.*.json
+
+# User-specific files
+user://
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+*.gd~
+*.tscn~
+
+# Custom assets (users add their own)
+assets/
+models/
+audio/
